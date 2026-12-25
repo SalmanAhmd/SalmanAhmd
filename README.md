@@ -1,84 +1,31 @@
-<!-- Your title -->
-## Hi, I'm Salman Ahmed Ansari 👋 from Mumbai.
-**Frontend Engineering Lead | React & React Native | Frontend Architecture**
+# Hi, I'm Salman Ahmed Ansari
 
-<!-- Your badges
-You can use the website to generate badges: https://shields.io/
--->
+**Senior Lead Frontend Engineer | React, TypeScript, React Native | Frontend Architecture**
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/SalmanAhmd)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ansari-salman)
-[![Instagram](https://img.shields.io/badge/-Instagram-c13584?style=flat&labelColor=c13584&logo=instagram&logoColor=white)](https://www.instagram.com/salmanansari__)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:salmanahmed1497@gmail.com)
+[Portfolio](https://salman-ahmed.site/) · [Resume](https://salman-ahmed.site/SalmanResume.pdf) · [LinkedIn](https://www.linkedin.com/in/ansari-salman/) · [Email](mailto:developer.salmanahmed@gmail.com)
 
-<!---### Glad to see you here! &nbsp; ![](https://visitor-badge.glitch.me/badge?page_id=SalmanAhmd&style=flat-square&color=0088cc)-->
+I'm a hands-on frontend engineer in Mumbai. Since June 2020 I've worked on one enterprise InsurTech platform at FynTune, from first React developer to owner of its frontend architecture. It serves 9M+ users and 12 client organizations (11 insurance brokers and 1 insurer) from a shared core, across 300+ modules and 550+ routes.
 
-Frontend Engineering Leader with 6.5+ years of experience building and scaling enterprise web and mobile applications using React.js and React Native.
+## What I work on
 
-Currently leading frontend engineering for a multi-tenant InsurTech platform serving 9M+ users across brokers, insurers, employers, and employees. Passionate about frontend architecture, scalable UI systems, performance optimization, and mentoring engineering teams.
+- Multi-tenant React architecture, where each client has its own products, branding and rules
+- Configuration-driven and permission-driven UI
+- Modernizing a large codebase while product delivery continues
 
-Checkout my [Resume](https://github.com/SalmanAhmd/SalmanAhmd/blob/main/SalmanResume.pdf).
+## Selected engineering work
 
-<!-- Talking about you -->
-**Talking about Personal Stuffs:**
+- **Build time:** cut production builds from 14 minutes to 3 by moving from Create React App to Vite 6, and later from 2.4 minutes to about 10 seconds with Vite 8. [Read the case study](https://salman-ahmed.site/work/modernizing-the-build/)
+- **Form upgrade:** moved hundreds of forms from React Hook Form v5 to v7 behind an internal adapter, without rewriting each call site. [Read the case study](https://salman-ahmed.site/work/upgrading-forms-behind-an-adapter/)
+- **Codebase cleanup:** removed about 83,600 lines of dead and duplicated code through an AI-assisted audit.
+- **React upgrades:** led the React 16 to 18 migration. The platform now runs React 19 in production.
+- **Technical direction:** set standards through design discussions and code review for a frontend team that grew from 3 to 9.
 
-<!-- Any image aligned to the right. Beware the width -->
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
+## Personal projects
 
+- [Life OS](https://github.com/SalmanAhmd/life-os): a planning app for tasks, events, goals, habits and notes. Next.js, TypeScript, Prisma and PostgreSQL. AI-assisted build.
+- [Finance OS](https://github.com/SalmanAhmd/personal-finance): a household finance app with exact integer-paise calculations and server-side access checks. Next.js, TypeScript, PostgreSQL, Vitest and Playwright. AI-assisted build.
 
+## Tools
 
-
-🚀 What I Do
-- Lead frontend engineering teams and drive technical strategy
-- Design scalable multi-tenant and configuration-driven platforms
-- Build enterprise-grade applications using React & React Native
-- Improve application performance, developer experience, and maintainability
-- Mentor engineers and contribute to hiring and team growth
-- Collaborate with product leaders, stakeholders, and enterprise clients
-
-
-
-<br/>
-
-📈 Highlights
-- Built and scaled an InsurTech platform serving 9M+ users
-- Progressed from Founding React Developer → Senior ReactJS Developer → Frontend Engineering Lead
-- Expanded frontend engineering from 3 to 9 developers
-- Delivered 300+ business modules across insurance and employee benefits ecosystems
-- Led React 16 → React 18 migration initiatives
-- Led CRA → Vite migration and frontend modernization efforts
-- Supported onboarding of 12 insurance organizations through scalable architecture
-
-🛠️ Tech Stack
-**Architecture**
-- Frontend Architecture
-- Multi-Tenant Systems
-- Configuration-Driven Platforms
-- Component Architecture
-- Scalable UI Design
-
-**Performance**
-- Code Splitting
-- Lazy Loading
-- Bundle Optimization
-- Image Optimization
-- Vite Migration
-
-**Leadership**
-- Engineering Leadership
-- Team Management
-- Technical Mentoring
-- Hiring & Interviewing
-- Stakeholder Management
-
-🌱 Currently Exploring
-- Modular Monolith Architecture
-- Turborepo & Monorepos
-- Frontend System Design
-- AI-assisted Software Development
-- Scalable Enterprise Frontend Patterns
-
-📫 Connect With Me \
-LinkedIn: https://www.linkedin.com/in/ansari-salman/ \
-Email: salmanahmed1497@gmail.com \
-Location: Mumbai, India
+- **Daily:** React, JavaScript, TypeScript, React Native, Redux Toolkit, React Query, React Router, React Hook Form, Tailwind CSS, Vite
+- **Working knowledge:** Next.js, Vitest, Playwright, web accessibility (WCAG)
