@@ -4,7 +4,7 @@
 
 [Portfolio](https://salman-ahmed.site/) · [Resume](https://salman-ahmed.site/SalmanResume.pdf) · [LinkedIn](https://www.linkedin.com/in/ansari-salman/) · [Email](mailto:developer.salmanahmed@gmail.com)
 
-I'm a hands-on frontend engineer in Mumbai. Since June 2020 I've worked on one enterprise InsurTech platform at FynTune, from first React developer to owner of its frontend architecture. It serves 9M+ users and 12 client organizations (11 insurance brokers and 1 insurer) from a shared core, across 300+ modules and 550+ routes.
+I'm a hands-on frontend engineer in Mumbai. Since June 2020 I've worked on one enterprise InsurTech platform at FynTune, from first React developer to owner of its frontend architecture. It serves 9M+ users and 12 client organizations from a shared core, across 300+ modules and 550+ routes.
 
 ## What I work on
 
